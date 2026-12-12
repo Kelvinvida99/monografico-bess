@@ -1,0 +1,3930 @@
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:22 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 6 Mb
+--- Starting execution: elapsed 0:00:00.021
+--- _KsrYns2QQPmuZVytZUyKUA.gms(647) 6 Mb
+--- Generating LP model m_regla
+--- _KsrYns2QQPmuZVytZUyKUA.gms(648) 14 Mb
+---   37,485 rows  19,349 columns  87,864 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.000E+00, 3.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.212
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78188 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [6e+00, 3e+01]
+  RHS     [3e+00, 6e+00]
+Presolving model
+29418 rows, 18831 cols, 48946 nonzeros 0s
+5073 rows, 13830 cols, 20112 nonzeros 0s
+2909 rows, 11666 cols, 15784 nonzeros 0s
+1585 rows, 10342 cols, 13136 nonzeros 0s
+1209 rows, 6583 cols, 9000 nonzeros 0s
+Dependent equations search running on 1006 equations with time limit of 6.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 6.00s)
+1006 rows, 4349 cols, 6562 nonzeros 0s
+Presolve reductions: rows 1006(-36478); columns 4349(-14999); nonzeros 6562(-71626) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0.3s
+        744     4.1975426391e+02 Pr: 0(0) 0.4s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 744
+Objective value     :  4.1975426380e+02
+P-D objective error :  4.7340856037e-16
+HiGHS run time      :          0.38
+--- Reading solution for model m_regla
+--- Executing after solve: elapsed 0:00:01.131
+--- _KsrYns2QQPmuZVytZUyKUA.gms(651) 14 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(682) 14 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_HJf8QLwHTDGv1uxNRr7fVQ.gdx
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:23 elapsed 0:00:01.135
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:23 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 14 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 14 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(870) 14 Mb
+--- Generating LP model m_regla
+--- _KsrYns2QQPmuZVytZUyKUA.gms(871) 18 Mb
+---   37,485 rows  19,349 columns  87,864 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.000E+00, 4.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.077
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78188 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [6e+00, 4e+01]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.3874061868e+02 Pr: 1209(6479.05) 0.0s
+       1010     4.3885126198e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+       1010     4.3885126198e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 1010
+Objective value     :  4.3885126198e+02
+P-D objective error :  8.4097225744e-16
+HiGHS run time      :          0.10
+--- Reading solution for model m_regla
+--- Executing after solve: elapsed 0:00:00.319
+--- _KsrYns2QQPmuZVytZUyKUA.gms(874) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(905) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_HJf8QLwHTDGv1uxNRr7fVQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(905) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:24 elapsed 0:00:00.321
+--- _KsrYns2QQPmuZVytZUyKUA.gms(905) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:24 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1093) 17 Mb
+--- Generating LP model m_regla
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1094) 18 Mb
+---   37,485 rows  19,349 columns  87,864 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 3.707E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.096
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78188 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 4e+01]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.2856512989e+02 Pr: 1164(1723.7) 0.0s
+        699     4.2788506779e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+        699     4.2788506779e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 699
+Objective value     :  4.2788506779e+02
+P-D objective error :  1.3932696140e-15
+HiGHS run time      :          0.08
+--- Reading solution for model m_regla
+--- Executing after solve: elapsed 0:00:00.309
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1097) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1128) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_HJf8QLwHTDGv1uxNRr7fVQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1128) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:24 elapsed 0:00:00.311
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1128) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:25 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1323) 17 Mb
+--- Generating LP model m_libre
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1324) 18 Mb
+---   37,082 rows  19,349 columns  87,461 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.000E+00, 3.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.111
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37081 rows; 19348 cols; 77785 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [6e+00, 3e+01]
+  RHS     [3e+00, 6e+00]
+Presolving model
+29418 rows, 19234 cols, 50154 nonzeros 0s
+5750 rows, 14910 cols, 22271 nonzeros 0s
+3546 rows, 12706 cols, 17863 nonzeros 0s
+2136 rows, 11296 cols, 15043 nonzeros 0s
+1209 rows, 6986 cols, 9805 nonzeros 0s
+Dependent equations search running on 805 equations with time limit of 6.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 6.00s)
+1208 rows, 4955 cols, 7773 nonzeros 0s
+Presolve reductions: rows 1208(-35873); columns 4955(-14393); nonzeros 7773(-70012) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0.4s
+        915     4.1902201210e+02 Pr: 0(0) 0.4s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 915
+Objective value     :  4.1902201199e+02
+P-D objective error :  9.4846973617e-16
+HiGHS run time      :          0.40
+--- Reading solution for model m_libre
+--- Executing after solve: elapsed 0:00:00.656
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1327) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1358) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_3pa991ljT8G4VYh97ZTvfQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1358) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:25 elapsed 0:00:00.658
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1358) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:26 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1553) 17 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1554) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.000E+00, 3.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.116
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [6e+00, 3e+01]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.1975438543e+02 Pr: 175(686.287) 0.0s
+        368     4.1918728279e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+        368     4.1918728279e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 368
+Objective value     :  4.1918728279e+02
+P-D objective error :  1.2189808715e-15
+HiGHS run time      :          0.08
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.335
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1557) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1588) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1588) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:26 elapsed 0:00:00.337
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1588) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:27 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1804) 17 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1805) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.123
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -2.4345277229e-02 Ph1: 2736(9102.65); Du: 313(0.0243453) 0.0s
+        612     4.1051939440e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.2s
+        612     4.1051939440e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.2s
+
+Model status        : Optimal
+Simplex   iterations: 612
+Objective value     :  4.1051939440e+02
+P-D objective error :  8.9894109045e-16
+HiGHS run time      :          0.17
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.443
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1808) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1839) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1839) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:28 elapsed 0:00:00.445
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1839) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:28 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2055) 17 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2056) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.133
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.0028864870e+02 Pr: 1327(4151.44) 0.0s
+        780     4.0008794098e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.3s
+        780     4.0008794098e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.3s
+
+Model status        : Optimal
+Simplex   iterations: 780
+Objective value     :  4.0008794098e+02
+P-D objective error :  6.3854988807e-16
+HiGHS run time      :          0.33
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.596
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2059) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2090) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2090) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:29 elapsed 0:00:00.598
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2090) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:30 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2306) 17 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2307) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.130
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.1386789086e+02 Pr: 997(3087.62) 0.0s
+        866     4.1347987928e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.3s
+        866     4.1347987928e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.3s
+
+Model status        : Optimal
+Simplex   iterations: 866
+Objective value     :  4.1347987928e+02
+P-D objective error :  6.8654808731e-16
+HiGHS run time      :          0.30
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.571
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2310) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2341) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2341) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:30 elapsed 0:00:00.572
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2341) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:31 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2557) 17 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2558) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.162
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.2509205137e+02 Pr: 4623(63957.2) 0.0s
+       2141     3.7205804004e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.9s
+       2141     3.7205804004e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.9s
+
+Model status        : Optimal
+Simplex   iterations: 2141
+Objective value     :  3.7205804004e+02
+P-D objective error :  6.1030403590e-16
+HiGHS run time      :          0.92
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:01.259
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2561) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2592) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2592) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:32 elapsed 0:00:01.263
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2592) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:33 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2808) 17 Mb
+--- Generating MIP model m_entero
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2809) 18 Mb
+---   37,486 rows  19,350 columns  88,269 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.133
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+WARNING: Row  36675 has         infeasibility of       1.367 from [lower, value, upper] = [            8.3;       6.9326087;             inf]
+WARNING: Row  36677 has         infeasibility of       14.93 from [lower, value, upper] = [      21.865041;       6.9326087;             inf]
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      3        14.93        25.81
+Row     residuals            0            0            0
+Initial variable level values are not feasible.
+MIP has 37485 rows; 19349 cols; 78593 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 2e+01]
+Presolving model
+29713 rows, 19236 cols, 61036 nonzeros 0s
+14798 rows, 13887 cols, 46956 nonzeros 0s
+12376 rows, 11465 cols, 50521 nonzeros 0s
+12072 rows, 11270 cols, 51400 nonzeros 0s
+Presolve reductions: rows 12072(-25413); columns 11270(-8079); nonzeros 51400(-27193) 
+
+Solving MIP model with:
+   12072 rows
+   11270 cols (0 binary, 1 integer, 0 implied int., 11269 continuous, 0 domain fixed)
+   51400 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            511.7859003        Large        0      0      0         0     0.6s
+ T       0       0         0   0.00%   327.3648396     417.293212        21.55%        0      0      0      3370     0.8s
+         1       0         1 100.00%   417.293212      417.293212         0.00%        0      0      0      3370     0.8s
+
+Solving report
+  Status            Optimal
+  Primal bound      417.293212034
+  Dual bound        417.293212034
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.073916016847
+  Solution status   feasible
+                    417.293212034 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.84
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     3370
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_entero
+--- Solver did not provide marginals for model m_entero
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.126
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2812) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2843) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_h_1C4Hq6RJmlnifEkq4qiQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2843) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:34 elapsed 0:00:01.128
+--- _KsrYns2QQPmuZVytZUyKUA.gms(2843) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:35 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3066) 17 Mb
+--- Generating MIP model m_entero
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3067) 18 Mb
+---   37,486 rows  19,350 columns  88,269 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.139
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Initial variable level values are feasible. Passing to HiGHS.
+MIP has 37485 rows; 19349 cols; 78593 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 2e+01]
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Presolving model
+29713 rows, 19236 cols, 61036 nonzeros 0s
+14798 rows, 13887 cols, 46956 nonzeros 0s
+12376 rows, 11465 cols, 50521 nonzeros 0s
+12073 rows, 11271 cols, 51407 nonzeros 0s
+Presolve reductions: rows 12073(-25412); columns 11271(-8078); nonzeros 51407(-27186) 
+
+MIP start solution is feasible, objective value is 417.293212034
+
+Solving MIP model with:
+   12073 rows
+   11271 cols (0 binary, 1 integer, 0 implied int., 11270 continuous, 0 domain fixed)
+   51407 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   313.0460889     417.293212        24.98%        0      0      0         0     0.6s
+ T       0       0         0   0.00%   313.0460889     407.3925367       23.16%        0      0      0      3524     0.7s
+         1       0         1 100.00%   407.3925367     407.3925367        0.00%        0      0      0      3524     0.7s
+
+Solving report
+  Status            Optimal
+  Primal bound      407.392536737
+  Dual bound        407.392536737
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.0319392319471
+  Solution status   feasible
+                    407.392536737 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.71
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     3524
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_entero
+--- Solver did not provide marginals for model m_entero
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:00.976
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3070) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3101) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_h_1C4Hq6RJmlnifEkq4qiQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3101) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:36 elapsed 0:00:00.979
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3101) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:36 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3324) 17 Mb
+--- Generating MIP model m_entero
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3325) 18 Mb
+---   37,486 rows  19,350 columns  88,269 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.130
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+WARNING: Row  36677 has         infeasibility of       2.542 from [lower, value, upper] = [       23.09527;       20.553138;             inf]
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      1        2.542        2.542
+Row     residuals            0            0            0
+Initial variable level values are not feasible.
+MIP has 37485 rows; 19349 cols; 78593 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 2e+01]
+Presolving model
+29713 rows, 19236 cols, 61036 nonzeros 0s
+14798 rows, 13887 cols, 46956 nonzeros 0s
+12376 rows, 11465 cols, 50521 nonzeros 0s
+12072 rows, 11270 cols, 51400 nonzeros 0s
+Presolve reductions: rows 12072(-25413); columns 11270(-8079); nonzeros 51400(-27193) 
+
+Solving MIP model with:
+   12072 rows
+   11270 cols (0 binary, 1 integer, 0 implied int., 11269 continuous, 0 domain fixed)
+   51400 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            511.7859003        Large        0      0      0         0     0.6s
+ T       0       0         0   0.00%   327.3648396     417.293212        21.55%        0      0      0      3370     0.7s
+         1       0         1 100.00%   417.293212      417.293212         0.00%        0      0      0      3370     0.7s
+
+Solving report
+  Status            Optimal
+  Primal bound      417.293212034
+  Dual bound        417.293212034
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.054251361042
+  Solution status   feasible
+                    417.293212034 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.75
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     3370
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_entero
+--- Solver did not provide marginals for model m_entero
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.043
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3359) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_h_1C4Hq6RJmlnifEkq4qiQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3359) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:38 elapsed 0:00:01.045
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3359) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:38 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 17 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 17 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3582) 17 Mb
+--- Generating MIP model m_entero
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3583) 18 Mb
+---   37,486 rows  19,350 columns  88,269 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.131
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Initial variable level values are feasible. Passing to HiGHS.
+MIP has 37485 rows; 19349 cols; 78593 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 6e+00]
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Presolving model
+29713 rows, 19237 cols, 70600 nonzeros 0s
+24189 rows, 13713 cols, 66101 nonzeros 0s
+21621 rows, 11254 cols, 69521 nonzeros 0s
+Presolve reductions: rows 21621(-15864); columns 11254(-8095); nonzeros 69521(-9072) 
+
+MIP start solution is feasible, objective value is 417.293212034
+
+Solving MIP model with:
+   21621 rows
+   11254 cols (0 binary, 1 integer, 0 implied int., 11253 continuous, 0 domain fixed)
+   69521 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            411.9346935        Large        0      0      0         0     0.7s
+ S       0       0         0   0.00%   115.9746167     376.5468458       69.20%        0      0      0         0     1.4s
+ R       0       0         0   0.00%   372.05804       374.7686915        0.72%        0      0      0      3199     1.6s
+         1       0         1 100.00%   374.7686915     374.7686915        0.00%     4841      1      0      3363     1.8s
+
+Solving report
+  Status            Optimal
+  Primal bound      374.768691511
+  Dual bound        374.768691511
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.546835052101
+  Solution status   feasible
+                    374.768691511 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.81
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     3363
+                    0 (strong br.)
+                    164 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_entero
+--- Solver did not provide marginals for model m_entero
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:02.085
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3586) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3617) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_h_1C4Hq6RJmlnifEkq4qiQ.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3617) 17 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:40 elapsed 0:00:02.086
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3617) 17 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:41 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3617) 18 Mb
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3854) 18 Mb
+--- Generating MIP model m_rango
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3855) 18 Mb
+---   37,488 rows  19,350 columns  88,273 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 3.000E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.124
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+WARNING: Row  34661 has         infeasibility of      0.9326 from [lower, value, upper] = [           -inf;       0.9326087;               0]
+WARNING: Row  37485 has         infeasibility of       12.72 from [lower, value, upper] = [              0;          -12.72;             inf]
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities    406        12.72        390.9
+Row     residuals            0            0            0
+Initial variable level values are not feasible.
+MIP has 37487 rows; 19349 cols; 78597 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [3e+00, 2e+01]
+  RHS     [3e+00, 8e+00]
+Presolving model
+29715 rows, 19235 cols, 50961 nonzeros 0s
+6149 rows, 14907 cols, 23069 nonzeros 0s
+3945 rows, 12703 cols, 18661 nonzeros 0s
+2538 rows, 11296 cols, 15847 nonzeros 0s
+1612 rows, 6988 cols, 10613 nonzeros 0s
+1611 rows, 4907 cols, 8531 nonzeros 0s
+Presolve reductions: rows 1611(-35876); columns 4907(-14442); nonzeros 8531(-70066) 
+
+Solving MIP model with:
+   1611 rows
+   4907 cols (0 binary, 0 integer, 0 implied int., 4907 continuous, 0 domain fixed)
+   8531 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            497.4671496        Large        0      0      0         0     0.4s
+ T       0       0         0   0.00%   337.8553192     416.0504494       18.79%        0      0      0      1387     0.5s
+         1       0         1 100.00%   416.0504494     416.0504494        0.00%        0      0      0      1387     0.5s
+
+Solving report
+  Status            Optimal
+  Primal bound      416.050449394
+  Dual bound        416.050449394
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.0121159004304
+  Solution status   feasible
+                    416.050449394 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            0.46
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     1387
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_rango
+--- Solver did not provide marginals for model m_rango
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:00.729
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3858) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3889) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_J_DlrtHkRRucCOB16ASucg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3889) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:42 elapsed 0:00:00.732
+--- _KsrYns2QQPmuZVytZUyKUA.gms(3889) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:42 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4126) 18 Mb
+--- Generating MIP model m_rango
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4127) 18 Mb
+---   37,488 rows  19,350 columns  88,273 non-zeroes
+---   1 discrete-columns
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 3.000E+00, 2.000E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.148
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Initial variable level values are feasible. Passing to HiGHS.
+MIP has 37487 rows; 19349 cols; 78597 nonzeros; 1 integer variables (0 binary)
+Coefficient ranges:
+  Matrix  [7e-01, 6e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [3e+00, 2e+01]
+  RHS     [3e+00, 6e+00]
+Assessing feasibility of MIP using primal feasibility and integrality tolerance of       1e-06
+Solution has               num          max          sum
+Col     infeasibilities      0            0            0
+Integer infeasibilities      0            0            0
+Row     infeasibilities      0            0            0
+Row     residuals            0            0            0
+Presolving model
+29715 rows, 19237 cols, 70604 nonzeros 0s
+24151 rows, 13713 cols, 66024 nonzeros 0s
+21583 rows, 11254 cols, 69444 nonzeros 0s
+Presolve reductions: rows 21583(-15904); columns 11254(-8095); nonzeros 69444(-9153) 
+
+MIP start solution is feasible, objective value is 416.050449394
+
+Solving MIP model with:
+   21583 rows
+   11254 cols (0 binary, 1 integer, 0 implied int., 11253 continuous, 0 domain fixed)
+   69444 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            407.0372338        Large        0      0      0         0     0.7s
+ T       0       0         0   0.00%   286.1624988     397.9130566       28.08%        0      0      0      4852     1.0s
+         1       0         1 100.00%   397.9130566     397.9130566        0.00%        0      0      0      4852     1.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      397.913056553
+  Dual bound        397.913056553
+  Gap               0% (tolerance: 0.0001%)
+  P-D integral      0.0967994109457
+  Solution status   feasible
+                    397.913056553 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            1.02
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     4852
+                    0 (strong br.)
+                    0 (separation)
+                    0 (heuristics)
+--- Reading solution for model m_rango
+--- Solver did not provide marginals for model m_rango
+--- To request marginals from the solver set option requestMarginals >= 1
+--- Executing after solve: elapsed 0:00:01.300
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4161) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_J_DlrtHkRRucCOB16ASucg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4161) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:44 elapsed 0:00:01.302
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4161) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:45 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4398) 18 Mb
+--- Generating LP model m_rango_lp
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4399) 18 Mb
+---   37,487 rows  19,349 columns  88,271 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 3.000E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.157
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37486 rows; 19348 cols; 78595 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 5e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [3e+00, 7e+00]
+  RHS     [3e+00, 6e+00]
+Presolving model
+29824 rows, 19237 cols, 70713 nonzeros 0s
+24185 rows, 13710 cols, 66105 nonzeros 0s
+Dependent equations search running on 1682 equations with time limit of 6.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 6.00s)
+21614 rows, 11248 cols, 69582 nonzeros 0s
+Presolve reductions: rows 21614(-15872); columns 11248(-8100); nonzeros 69582(-9013) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -1.4265882110e+01 Ph1: 4304(8307.57); Du: 1678(14.2659) 0.2s
+       4598     3.9658368802e+02 Pr: 0(0); Du: 0(1.14835e-07) 0.6s
+       4598     3.9658368802e+02 Pr: 0(0); Du: 0(1.14835e-07) 0.6s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 4598
+Objective value     :  3.9658368802e+02
+P-D objective error :  1.4315223862e-16
+HiGHS run time      :          0.62
+--- Reading solution for model m_rango_lp
+--- Executing after solve: elapsed 0:00:00.897
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4402) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4433) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_ptDg5SEBRxOYdcPfrDAZdw.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4433) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:45 elapsed 0:00:00.900
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4433) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:46 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4642) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4643) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 5.640E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.123
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [6e+00, 7e+00]
+  RHS     [3e+00, 8e+00]
+Presolving model
+29822 rows, 19235 cols, 50961 nonzeros 0s
+6123 rows, 14879 cols, 23045 nonzeros 0s
+3634 rows, 9482 cols, 14962 nonzeros 0s
+2322 rows, 6136 cols, 9728 nonzeros 0s
+1049 rows, 2976 cols, 4718 nonzeros 0s
+569 rows, 1648 cols, 2736 nonzeros 0s
+437 rows, 1202 cols, 2106 nonzeros 0s
+392 rows, 812 cols, 1538 nonzeros 0s
+352 rows, 659 cols, 1341 nonzeros 0s
+329 rows, 490 cols, 1032 nonzeros 0s
+Dependent equations search running on 192 equations with time limit of 6.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 6.00s)
+328 rows, 434 cols, 926 nonzeros 0s
+Presolve reductions: rows 328(-37156); columns 434(-18914); nonzeros 926(-77665) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0    -6.1064952789e-04 Ph1: 2(1.82209); Du: 2(0.00061065) 0.6s
+        238     3.9709736617e+02 Pr: 0(0) 0.6s
+        238     3.9709736617e+02 Pr: 0(0) 0.6s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 238
+Objective value     :  3.9709736617e+02
+P-D objective error :  5.0038552300e-16
+HiGHS run time      :          0.65
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.891
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4646) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4677) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4677) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:47 elapsed 0:00:00.893
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4677) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:48 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.016
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4886) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4887) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 1.128E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.159
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 1e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.6864111826e+02 Pr: 1196(3274.45); Du: 0(9.62415e-08) 0.0s
+        527     3.8012720972e+02 Pr: 0(0); Du: 0(3.16587e-17) 0.1s
+        527     3.8012720972e+02 Pr: 0(0); Du: 0(3.16587e-17) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 527
+Objective value     :  3.8012720972e+02
+P-D objective error :  2.9868289712e-16
+HiGHS run time      :          0.08
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.376
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4890) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4921) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4921) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:48 elapsed 0:00:00.379
+--- _KsrYns2QQPmuZVytZUyKUA.gms(4921) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:49 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5130) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5131) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 1.692E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.149
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.8917473454e+02 Pr: 711(1849.04) 0.0s
+        423     3.8889799481e+02 Pr: 0(0); Du: 0(1.69136e-17) 0.1s
+        423     3.8889799481e+02 Pr: 0(0); Du: 0(1.69136e-17) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 423
+Objective value     :  3.8889799481e+02
+P-D objective error :  8.0287728212e-16
+HiGHS run time      :          0.07
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.338
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5134) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5165) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5165) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:49 elapsed 0:00:00.339
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5165) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:50 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5374) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5375) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.256E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.150
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 2e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.9824391021e+02 Pr: 1037(2108.26) 0.0s
+        857     3.9798436179e+02 Pr: 0(0); Du: 0(9.69107e-08) 0.1s
+        857     3.9798436179e+02 Pr: 0(0); Du: 0(9.69107e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 857
+Objective value     :  3.9798436179e+02
+P-D objective error :  1.1411924645e-15
+HiGHS run time      :          0.13
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.406
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5378) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5409) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5409) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:50 elapsed 0:00:00.407
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5409) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:51 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5618) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5619) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 2.820E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.127
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 3e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.0795041878e+02 Pr: 457(667.16) 0.0s
+        368     4.0739253674e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+        368     4.0739253674e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 368
+Objective value     :  4.0739253674e+02
+P-D objective error :  6.9679405408e-16
+HiGHS run time      :          0.06
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.310
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5622) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5653) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5653) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:51 elapsed 0:00:00.313
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5653) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:52 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5862) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5863) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 3.384E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.130
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 3e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.1784730198e+02 Pr: 554(1666.83) 0.0s
+        641     4.1729321203e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+        641     4.1729321203e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 641
+Objective value     :  4.1729321203e+02
+P-D objective error :  8.1633809105e-16
+HiGHS run time      :          0.09
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.342
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5866) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5897) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5897) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:52 elapsed 0:00:00.345
+--- _KsrYns2QQPmuZVytZUyKUA.gms(5897) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:53 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6106) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6107) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 3.948E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.123
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 4e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.2836699532e+02 Pr: 799(1998.29) 0.0s
+        736     4.2773691467e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+        736     4.2773691467e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 736
+Objective value     :  4.2773691467e+02
+P-D objective error :  7.3006037785e-16
+HiGHS run time      :          0.08
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.321
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6110) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6141) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6141) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:53 elapsed 0:00:00.322
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6141) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:54 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6350) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6351) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 4.512E+01] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.121
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 5e+01]
+  RHS     [3e+00, 8e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.3967827717e+02 Pr: 514(1550.43) 0.0s
+        330     4.3885651999e+02 Pr: 0(0); Du: 0(5.63785e-18) 0.1s
+        330     4.3885651999e+02 Pr: 0(0); Du: 0(5.63785e-18) 0.1s
+
+Model status        : Optimal
+Simplex   iterations: 330
+Objective value     :  4.3885651999e+02
+P-D objective error :  9.0565159254e-16
+HiGHS run time      :          0.07
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.325
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6354) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6385) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6385) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:54 elapsed 0:00:00.327
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6385) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:55 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6601) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6602) 18 Mb
+---   37,888 rows  19,349 columns  89,073 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.127
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37887 rows; 19348 cols; 79397 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.4815848658e+02 Pr: 6096(111262); Du: 0(5.10277e-08) 0.0s
+       1606     4.1084625827e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+       1606     4.1084625827e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+
+Model status        : Optimal
+Simplex   iterations: 1606
+Objective value     :  4.1084625827e+02
+P-D objective error :  1.6582648137e-15
+HiGHS run time      :          0.58
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.843
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6605) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6636) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6636) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:56 elapsed 0:00:00.844
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6636) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:56 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6852) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6853) 18 Mb
+---   37,888 rows  19,349 columns  89,073 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.133
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37887 rows; 19348 cols; 79397 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.2618318909e+02 Pr: 4634(67575.6); Du: 0(5.49571e-09) 0.0s
+       1651     3.8746780463e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+       1651     3.8746780463e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+
+Model status        : Optimal
+Simplex   iterations: 1651
+Objective value     :  3.8746780463e+02
+P-D objective error :  1.4651581441e-16
+HiGHS run time      :          0.60
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.862
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6856) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6887) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6887) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:57 elapsed 0:00:00.864
+--- _KsrYns2QQPmuZVytZUyKUA.gms(6887) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 09:59:58 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7103) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7104) 18 Mb
+---   38,291 rows  19,349 columns  89,879 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.128
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 38290 rows; 19348 cols; 80203 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.8792574107e+02 Pr: 405(2803.21); Du: 0(7.11865e-08) 0.0s
+       1546     4.1142478055e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+       1546     4.1142478055e+02 Pr: 0(0); Du: 0(4.84553e-08) 0.6s
+
+Model status        : Optimal
+Simplex   iterations: 1546
+Objective value     :  4.1142478055e+02
+P-D objective error :  1.2419519143e-15
+HiGHS run time      :          0.63
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.903
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7107) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7138) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7138) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 09:59:59 elapsed 0:00:00.905
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7138) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:00 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7354) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7355) 18 Mb
+---   38,291 rows  19,349 columns  89,879 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.189
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 38290 rows; 19348 cols; 80203 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.2770379859e+02 Pr: 4682(75741.4); Du: 0(1.17811e-07) 0.1s
+       1986     3.9334744427e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.2s
+       1986     3.9334744427e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.2s
+
+Model status        : Optimal
+Simplex   iterations: 1986
+Objective value     :  3.9334744427e+02
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          1.17
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:01.595
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7358) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7389) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7389) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:01 elapsed 0:00:01.615
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7389) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:02 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7605) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7606) 18 Mb
+---   38,694 rows  19,349 columns  90,685 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.176
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 38693 rows; 19348 cols; 81009 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     4.0365933556e+02 Pr: 1740(13610.6) 0.0s
+       2179     4.2506560262e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.2s
+       2179     4.2506560262e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.2s
+
+Model status        : Optimal
+Simplex   iterations: 2179
+Objective value     :  4.2506560262e+02
+P-D objective error :  9.3500021990e-16
+HiGHS run time      :          1.19
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:01.517
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7609) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7640) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7640) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:04 elapsed 0:00:01.519
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7640) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:05 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.016
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7856) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7857) 18 Mb
+---   38,694 rows  19,349 columns  90,685 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.174
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 38693 rows; 19348 cols; 81009 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 6e+00]
+Solving LP with useful basis so presolve not used
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     3.8960767522e+02 Pr: 2366(34275.2) 0.0s
+       1761     3.9334744427e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.0s
+       1761     3.9334744427e+02 Pr: 0(0); Du: 0(4.84553e-08) 1.0s
+
+Model status        : Optimal
+Simplex   iterations: 1761
+Objective value     :  3.9334744427e+02
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          1.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:01.365
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7860) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7891) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7891) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:06 elapsed 0:00:01.367
+--- _KsrYns2QQPmuZVytZUyKUA.gms(7891) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:08 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8107) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8108) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.197
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Presolving model
+29822 rows, 19236 cols, 61036 nonzeros 0s
+14795 rows, 13884 cols, 46960 nonzeros 0s
+12371 rows, 11460 cols, 50569 nonzeros 0s
+Dependent equations search running on 1709 equations with time limit of 6.00s
+Dependent equations search removed 0 rows and 0 nonzeros in 0.00s (limit = 6.00s)
+12074 rows, 11272 cols, 51406 nonzeros 0s
+Presolve reductions: rows 12074(-25410); columns 11272(-8076); nonzeros 51406(-27185) 
+Solving the presolved LP
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0.5s
+       3254     3.7247806263e+02 Pr: 0(0); Du: 0(1.14835e-07) 0.8s
+       3254     3.7247806263e+02 Pr: 0(0); Du: 0(1.14835e-07) 0.8s
+
+Performed postsolve
+Solving the original LP from the solution after postsolve
+
+Model status        : Optimal
+Simplex   iterations: 3254
+Objective value     :  3.7247806263e+02
+P-D objective error :  3.0480837645e-16
+HiGHS run time      :          0.85
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:01.240
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8111) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8142) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8142) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:09 elapsed 0:00:01.243
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8142) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:10 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8358) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8359) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.172
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9149872851e+02
+P-D objective error :  2.1751378790e-16
+HiGHS run time      :          0.04
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.413
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8362) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8393) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8393) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:10 elapsed 0:00:00.416
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8393) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:11 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8609) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8610) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.154
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  4.0100906146e+02
+P-D objective error :  1.4157443584e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.327
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8613) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8644) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8644) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:12 elapsed 0:00:00.330
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8644) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:13 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.015
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8860) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8861) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.164
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9625389498e+02
+P-D objective error :  1.4327123080e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.353
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8864) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8895) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8895) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:13 elapsed 0:00:00.356
+--- _KsrYns2QQPmuZVytZUyKUA.gms(8895) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:14 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9111) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9112) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.127
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9387631175e+02
+P-D objective error :  2.1620245880e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.318
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9115) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9146) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9146) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:14 elapsed 0:00:00.325
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9146) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:15 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9362) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9363) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.129
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9268752013e+02
+P-D objective error :  2.1685614097e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.293
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9366) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9397) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9397) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:15 elapsed 0:00:00.296
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9397) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:16 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9613) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9614) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.123
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9328191594e+02
+P-D objective error :  1.4435253769e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.271
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9617) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9648) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9648) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:16 elapsed 0:00:00.272
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9648) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:17 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9864) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9865) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.132
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9357911384e+02
+P-D objective error :  1.4424367307e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.276
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9868) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9899) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9899) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:17 elapsed 0:00:00.277
+--- _KsrYns2QQPmuZVytZUyKUA.gms(9899) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:18 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.008
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10115) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10116) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.128
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9343051489e+02
+P-D objective error :  2.1644712727e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.268
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10119) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10150) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10150) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:18 elapsed 0:00:00.269
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10150) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:19 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10366) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10367) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.126
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9335621542e+02
+P-D objective error :  2.1648795919e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.272
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10370) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10401) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10401) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:19 elapsed 0:00:00.273
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10401) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:20 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10617) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10618) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.134
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331906568e+02
+P-D objective error :  2.1650838094e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.284
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10621) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10652) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10652) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:21 elapsed 0:00:00.286
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10652) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:21 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.009
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10868) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10869) 18 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.129
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9330049081e+02
+P-D objective error :  2.1651859325e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.280
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10872) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10903) 18 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10903) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:21 elapsed 0:00:00.282
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10903) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:22 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- _KsrYns2QQPmuZVytZUyKUA.gms(10903) 18 Mb
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11119) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11120) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.127
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9330977824e+02
+P-D objective error :  2.1651348697e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.280
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11123) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11154) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11154) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:22 elapsed 0:00:00.281
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11154) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:23 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11370) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11371) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.140
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331442196e+02
+P-D objective error :  7.2170311308e-17
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.337
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11374) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11405) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11405) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:24 elapsed 0:00:00.339
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11405) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:24 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11621) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11622) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.122
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331674382e+02
+P-D objective error :  2.1650965742e-16
+HiGHS run time      :          0.02
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.290
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11625) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11656) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11656) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:25 elapsed 0:00:00.292
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11656) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:25 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11872) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11873) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.169
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331790475e+02
+P-D objective error :  1.4433934612e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.345
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11876) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11907) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11907) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:26 elapsed 0:00:00.346
+--- _KsrYns2QQPmuZVytZUyKUA.gms(11907) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:27 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.011
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12123) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12124) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.129
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331848521e+02
+P-D objective error :  2.1650870006e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.300
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12127) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12158) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12158) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:27 elapsed 0:00:00.302
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12158) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:28 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.013
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12374) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12375) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.133
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331877545e+02
+P-D objective error :  2.1650854050e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.343
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12378) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12409) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12409) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:28 elapsed 0:00:00.345
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12409) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:29 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.012
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12625) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12626) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.160
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331892056e+02
+P-D objective error :  2.1650846072e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.369
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12629) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12660) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12660) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:30 elapsed 0:00:00.372
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12660) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:31 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.016
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12876) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12877) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.143
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331899312e+02
+P-D objective error :  2.1650842083e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.319
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12880) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12911) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12911) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:31 elapsed 0:00:00.322
+--- _KsrYns2QQPmuZVytZUyKUA.gms(12911) 18 Mb
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Start 11/25/26 10:00:32 54.7.0 8b4e16d1 WEX-WEI x86 64bit/MS Windows
+--- Applying:
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gmsprmNT.txt
+    C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\gamsconfig_personal.yaml
+--- GAMS Parameters defined
+    Input C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.gms
+    Output C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUA.lst
+    ScrDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\tmp89amkpo9\
+    SysDir C:\Users\Curso\AppData\Local\Programs\Python\Python311\Lib\site-packages\gamspy_base\
+    LogOption 3
+    License C:\Users\Curso\Documents\GAMSPy\gamspy_license.txt
+    OptDir C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\
+    LimRow 0
+    LimCol 0
+    GDX C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+    SolPrint 0
+    SolveLink 2
+    PreviousWork 1
+    gdxSymbols newOrChangedNoData
+System information: 4 physical cores and 8 Gb physical memory detected
+--- Starting compilation
+--- _KsrYns2QQPmuZVytZUyKUA.gms(1) 18 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(67) 18 Mb
+--- Starting execution: elapsed 0:00:00.010
+--- _KsrYns2QQPmuZVytZUyKUA.gms(13127) 18 Mb
+--- Generating LP model m_firme
+--- _KsrYns2QQPmuZVytZUyKUA.gms(13128) 19 Mb
+---   37,485 rows  19,349 columns  88,267 non-zeroes
+--- Range statistics (absolute non-zero finite values)
+--- RHS       [min, max] : [ 2.565E+00, 3.933E+02] - Zero values observed as well
+--- Bound     [min, max] : [ 6.933E+00, 6.933E+00] - Zero values observed as well
+--- Matrix    [min, max] : [ 2.835E-03, 9.157E+00]
+--- Executing HIGHS (Solvelink=2): elapsed 0:00:00.125
+
+HIGHS            54.7.0 8b4e16d1 Nov 9, 2026           WEI x86 64bit/MS Window
+
+Running HiGHS 1.14.0 (git hash: 7df0786de3): Copyright (c) 2026 under Apache 2.0 license terms
+Using BLAS: Intel MKL 
+Options set:
+  time_limit           = 600
+  log_to_console       = false
+  mip_rel_gap          = 1e-06
+  mip_abs_gap          = 0
+  pdlp_cupdlpc_restart_method = 0
+
+LP has 37484 rows; 19348 cols; 78591 nonzeros
+Coefficient ranges:
+  Matrix  [7e-01, 1e+00]
+  Cost    [3e-03, 9e+00]
+  Bound   [7e+00, 7e+00]
+  RHS     [3e+00, 2e+01]
+Solving LP with useful basis so presolve not used
+
+Model status        : Optimal
+Objective value     :  3.9331902940e+02
+P-D objective error :  2.1650840088e-16
+HiGHS run time      :          0.03
+--- Reading solution for model m_firme
+--- Executing after solve: elapsed 0:00:00.305
+--- _KsrYns2QQPmuZVytZUyKUA.gms(13131) 19 Mb
+--- _KsrYns2QQPmuZVytZUyKUA.gms(13162) 19 Mb
+--- GDX File (execute_unload) C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_GOIAN49WTSqpLTlf9Kawwg.gdx
+--- _KsrYns2QQPmuZVytZUyKUA.gms(13162) 18 Mb
+--- GDX File C:\Users\Curso\AppData\Local\Temp\tmpcw4pbeu0\_KsrYns2QQPmuZVytZUyKUAout.gdx
+*** Status: Normal completion
+--- Job _KsrYns2QQPmuZVytZUyKUA.gms Stop 11/25/26 10:00:32 elapsed 0:00:00.307

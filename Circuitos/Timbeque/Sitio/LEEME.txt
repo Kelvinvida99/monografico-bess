@@ -1,0 +1,19 @@
+Sitio de implantación del BESS (sección 3.3.6, Figuras 3.9 y 3.10 del monográfico v10)
+
+Archivos
+- osm_entorno_Timbeque.osm: extracto de OpenStreetMap del entorno de la subestación Timbeque II,
+  descargado el 21-nov-2026 de https://api.openstreetmap.org/api/0.6/map?bbox=-69.8890,18.4835,-69.8800,18.4925
+  (© colaboradores de OpenStreetMap, licencia ODbL).
+- plano.py: genera la Figura 3.9 (fig39_ubicacion.png) y sitios.json con las áreas y distancias de los sitios.
+  Usa el extracto OSM y el modelo del circuito (../tim208.xlsx). Coordenadas UTM zona 19N, en metros
+  respecto del punto de conexión Term_TIM208_302.
+- fotos.py: genera la Figura 3.10 (fig310_sitios.jpg) con las fotografías de ../Fotos.
+- sitios.json: áreas y distancias que usa la hoja «Implantación» de Calculos_respaldo_Monografico_v10.xlsx.
+
+Requisitos: Python 3 con matplotlib, pyproj, shapely, openpyxl y pillow
+  (pip install matplotlib pyproj shapely openpyxl pillow)
+Ejecución, desde esta carpeta:  python plano.py   y   python fotos.py
+
+El contorno del patio de materiales (sitio B) se estimó sobre la captura satelital de Google
+(../Fotos/Captura de pantalla 2026-11-21 160655.png) con la cartografía como escala; sus vértices
+están en plano.py (variable DEP) y en la hoja «Implantación».

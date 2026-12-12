@@ -1,0 +1,832 @@
+{
+ "sitios": {
+  "159306777": {
+   "tipo": "substation",
+   "area_m2": 11234.8,
+   "dist_pcc_m": 26.5,
+   "centroide": [
+    -69.0,
+    -73.4
+   ]
+  },
+  "178351752": {
+   "tipo": "meadow",
+   "area_m2": 2349.7,
+   "dist_pcc_m": 191.0,
+   "centroide": [
+    -206.6,
+    106.7
+   ]
+  },
+  "178351754": {
+   "tipo": "meadow",
+   "area_m2": 7190.2,
+   "dist_pcc_m": 76.3,
+   "centroide": [
+    -32.9,
+    117.3
+   ]
+  },
+  "178351756": {
+   "tipo": "meadow",
+   "area_m2": 783.4,
+   "dist_pcc_m": 145.1,
+   "centroide": [
+    -108.6,
+    135.9
+   ]
+  },
+  "178351757": {
+   "tipo": "meadow",
+   "area_m2": 3023.8,
+   "dist_pcc_m": 137.1,
+   "centroide": [
+    -146.8,
+    107.3
+   ]
+  },
+  "178351759": {
+   "tipo": "meadow",
+   "area_m2": 1343.4,
+   "dist_pcc_m": 202.5,
+   "centroide": [
+    -147.6,
+    173.5
+   ]
+  },
+  "178352481": {
+   "tipo": "meadow",
+   "area_m2": 1072.5,
+   "dist_pcc_m": 197.1,
+   "centroide": [
+    -109.5,
+    191.3
+   ]
+  },
+  "178352483": {
+   "tipo": "meadow",
+   "area_m2": 1064.0,
+   "dist_pcc_m": 230.3,
+   "centroide": [
+    -98.9,
+    231.2
+   ]
+  },
+  "178352488": {
+   "tipo": "meadow",
+   "area_m2": 1155.8,
+   "dist_pcc_m": 113.7,
+   "centroide": [
+    -179.2,
+    17.7
+   ]
+  },
+  "205168261": {
+   "tipo": "substation",
+   "area_m2": 2818.1,
+   "dist_pcc_m": 207.7,
+   "centroide": [
+    70.4,
+    -248.9
+   ]
+  },
+  "205168262": {
+   "tipo": "building",
+   "area_m2": 114.4,
+   "dist_pcc_m": 244.0,
+   "centroide": [
+    -35.7,
+    -247.5
+   ]
+  },
+  "205168263": {
+   "tipo": "building",
+   "area_m2": 782.4,
+   "dist_pcc_m": 193.6,
+   "centroide": [
+    -73.4,
+    -196.1
+   ]
+  },
+  "205168264": {
+   "tipo": "building",
+   "area_m2": 782.7,
+   "dist_pcc_m": 236.0,
+   "centroide": [
+    -73.7,
+    -240.8
+   ]
+  },
+  "407784064": {
+   "tipo": "building",
+   "area_m2": 215.6,
+   "dist_pcc_m": 524.4,
+   "centroide": [
+    2.9,
+    534.8
+   ]
+  },
+  "407787257": {
+   "tipo": "building",
+   "area_m2": 46.8,
+   "dist_pcc_m": 268.6,
+   "centroide": [
+    -21.4,
+    270.6
+   ]
+  },
+  "407787258": {
+   "tipo": "building",
+   "area_m2": 58.2,
+   "dist_pcc_m": 262.6,
+   "centroide": [
+    -21.9,
+    265.4
+   ]
+  },
+  "407787259": {
+   "tipo": "building",
+   "area_m2": 30.4,
+   "dist_pcc_m": 412.1,
+   "centroide": [
+    -203.5,
+    362.9
+   ]
+  },
+  "407787260": {
+   "tipo": "building",
+   "area_m2": 53.4,
+   "dist_pcc_m": 424.7,
+   "centroide": [
+    -198.5,
+    381.3
+   ]
+  },
+  "407787261": {
+   "tipo": "building",
+   "area_m2": 28.3,
+   "dist_pcc_m": 435.8,
+   "centroide": [
+    -200.1,
+    391.2
+   ]
+  },
+  "407789054": {
+   "tipo": "building",
+   "area_m2": 34.2,
+   "dist_pcc_m": 454.3,
+   "centroide": [
+    -197.0,
+    413.6
+   ]
+  },
+  "407789056": {
+   "tipo": "building",
+   "area_m2": 38.8,
+   "dist_pcc_m": 470.8,
+   "centroide": [
+    -192.9,
+    434.3
+   ]
+  },
+  "407789057": {
+   "tipo": "building",
+   "area_m2": 24.7,
+   "dist_pcc_m": 464.3,
+   "centroide": [
+    -195.8,
+    424.7
+   ]
+  },
+  "407789058": {
+   "tipo": "building",
+   "area_m2": 24.8,
+   "dist_pcc_m": 488.1,
+   "centroide": [
+    -177.8,
+    458.2
+   ]
+  },
+  "407789060": {
+   "tipo": "building",
+   "area_m2": 24.1,
+   "dist_pcc_m": 574.2,
+   "centroide": [
+    -233.8,
+    527.2
+   ]
+  },
+  "407789061": {
+   "tipo": "building",
+   "area_m2": 5.9,
+   "dist_pcc_m": 750.9,
+   "centroide": [
+    -347.3,
+    667.5
+   ]
+  },
+  "407986579": {
+   "tipo": "building",
+   "area_m2": 20.7,
+   "dist_pcc_m": 488.4,
+   "centroide": [
+    28.8,
+    490.0
+   ]
+  },
+  "407986580": {
+   "tipo": "building",
+   "area_m2": 41.5,
+   "dist_pcc_m": 468.1,
+   "centroide": [
+    29.1,
+    469.9
+   ]
+  },
+  "407986581": {
+   "tipo": "building",
+   "area_m2": 44.6,
+   "dist_pcc_m": 463.7,
+   "centroide": [
+    28.5,
+    465.7
+   ]
+  },
+  "407986583": {
+   "tipo": "building",
+   "area_m2": 75.6,
+   "dist_pcc_m": 410.9,
+   "centroide": [
+    21.6,
+    415.7
+   ]
+  },
+  "407986585": {
+   "tipo": "building",
+   "area_m2": 20.7,
+   "dist_pcc_m": 356.7,
+   "centroide": [
+    -232.4,
+    273.9
+   ]
+  },
+  "407986586": {
+   "tipo": "building",
+   "area_m2": 6.3,
+   "dist_pcc_m": 380.4,
+   "centroide": [
+    -237.5,
+    299.3
+   ]
+  },
+  "407987630": {
+   "tipo": "building",
+   "area_m2": 44.4,
+   "dist_pcc_m": 451.8,
+   "centroide": [
+    -219.6,
+    400.1
+   ]
+  },
+  "407987631": {
+   "tipo": "building",
+   "area_m2": 49.5,
+   "dist_pcc_m": 482.0,
+   "centroide": [
+    -216.4,
+    436.6
+   ]
+  },
+  "407987632": {
+   "tipo": "building",
+   "area_m2": 58.4,
+   "dist_pcc_m": 495.9,
+   "centroide": [
+    -203.2,
+    457.6
+   ]
+  },
+  "407987633": {
+   "tipo": "building",
+   "area_m2": 59.3,
+   "dist_pcc_m": 512.0,
+   "centroide": [
+    -215.0,
+    469.3
+   ]
+  },
+  "407987635": {
+   "tipo": "building",
+   "area_m2": 42.8,
+   "dist_pcc_m": 543.0,
+   "centroide": [
+    -234.6,
+    493.7
+   ]
+  },
+  "407987636": {
+   "tipo": "building",
+   "area_m2": 78.6,
+   "dist_pcc_m": 560.2,
+   "centroide": [
+    -249.6,
+    507.2
+   ]
+  },
+  "407987637": {
+   "tipo": "building",
+   "area_m2": 18.3,
+   "dist_pcc_m": 598.3,
+   "centroide": [
+    -268.4,
+    537.0
+   ]
+  },
+  "407987640": {
+   "tipo": "building",
+   "area_m2": 161.8,
+   "dist_pcc_m": 631.9,
+   "centroide": [
+    -302.4,
+    564.6
+   ]
+  },
+  "407989615": {
+   "tipo": "building",
+   "area_m2": 101.2,
+   "dist_pcc_m": 662.8,
+   "centroide": [
+    -318.3,
+    589.2
+   ]
+  },
+  "408746999": {
+   "tipo": "building",
+   "area_m2": 543.6,
+   "dist_pcc_m": 415.9,
+   "centroide": [
+    -418.1,
+    112.0
+   ]
+  },
+  "408747000": {
+   "tipo": "building",
+   "area_m2": 224.7,
+   "dist_pcc_m": 477.3,
+   "centroide": [
+    -458.1,
+    169.6
+   ]
+  },
+  "408747001": {
+   "tipo": "building",
+   "area_m2": 216.3,
+   "dist_pcc_m": 546.1,
+   "centroide": [
+    -507.0,
+    228.4
+   ]
+  },
+  "410659822": {
+   "tipo": "building",
+   "area_m2": 278.5,
+   "dist_pcc_m": 562.3,
+   "centroide": [
+    -534.3,
+    208.5
+   ]
+  },
+  "870947963": {
+   "tipo": "building",
+   "area_m2": 88.4,
+   "dist_pcc_m": 484.5,
+   "centroide": [
+    -398.2,
+    -284.4
+   ]
+  },
+  "870947964": {
+   "tipo": "building",
+   "area_m2": 132.5,
+   "dist_pcc_m": 503.6,
+   "centroide": [
+    -424.1,
+    -283.5
+   ]
+  },
+  "870947965": {
+   "tipo": "building",
+   "area_m2": 210.0,
+   "dist_pcc_m": 496.2,
+   "centroide": [
+    -410.3,
+    -299.6
+   ]
+  },
+  "870947966": {
+   "tipo": "building",
+   "area_m2": 76.7,
+   "dist_pcc_m": 536.7,
+   "centroide": [
+    -469.3,
+    -272.7
+   ]
+  },
+  "870947967": {
+   "tipo": "building",
+   "area_m2": 69.9,
+   "dist_pcc_m": 495.3,
+   "centroide": [
+    -427.9,
+    -257.6
+   ]
+  },
+  "870947968": {
+   "tipo": "building",
+   "area_m2": 12.7,
+   "dist_pcc_m": 512.1,
+   "centroide": [
+    -443.7,
+    -261.3
+   ]
+  },
+  "870947969": {
+   "tipo": "building",
+   "area_m2": 95.4,
+   "dist_pcc_m": 503.3,
+   "centroide": [
+    -445.6,
+    -253.4
+   ]
+  },
+  "886313585": {
+   "tipo": "building",
+   "area_m2": 177.7,
+   "dist_pcc_m": 526.6,
+   "centroide": [
+    -388.4,
+    365.7
+   ]
+  },
+  "886313586": {
+   "tipo": "building",
+   "area_m2": 141.9,
+   "dist_pcc_m": 558.8,
+   "centroide": [
+    -409.6,
+    388.9
+   ]
+  },
+  "886313587": {
+   "tipo": "building",
+   "area_m2": 164.8,
+   "dist_pcc_m": 577.5,
+   "centroide": [
+    -431.0,
+    394.5
+   ]
+  },
+  "886313588": {
+   "tipo": "building",
+   "area_m2": 33.1,
+   "dist_pcc_m": 542.4,
+   "centroide": [
+    -411.0,
+    362.2
+   ]
+  },
+  "886313589": {
+   "tipo": "building",
+   "area_m2": 58.9,
+   "dist_pcc_m": 543.2,
+   "centroide": [
+    -414.9,
+    360.4
+   ]
+  },
+  "886313590": {
+   "tipo": "building",
+   "area_m2": 162.3,
+   "dist_pcc_m": 560.5,
+   "centroide": [
+    -445.0,
+    351.0
+   ]
+  },
+  "886313591": {
+   "tipo": "building",
+   "area_m2": 194.2,
+   "dist_pcc_m": 549.7,
+   "centroide": [
+    -435.6,
+    346.5
+   ]
+  },
+  "886313592": {
+   "tipo": "building",
+   "area_m2": 191.7,
+   "dist_pcc_m": 524.0,
+   "centroide": [
+    -408.5,
+    344.5
+   ]
+  },
+  "934474990": {
+   "tipo": "building",
+   "area_m2": 89.9,
+   "dist_pcc_m": 221.5,
+   "centroide": [
+    -190.8,
+    -119.5
+   ]
+  },
+  "934474991": {
+   "tipo": "building",
+   "area_m2": 108.3,
+   "dist_pcc_m": 261.1,
+   "centroide": [
+    -224.1,
+    -141.9
+   ]
+  },
+  "934474992": {
+   "tipo": "building",
+   "area_m2": 99.4,
+   "dist_pcc_m": 211.9,
+   "centroide": [
+    -197.2,
+    -91.2
+   ]
+  },
+  "934474993": {
+   "tipo": "building",
+   "area_m2": 102.0,
+   "dist_pcc_m": 240.2,
+   "centroide": [
+    -220.7,
+    -105.0
+   ]
+  },
+  "934474994": {
+   "tipo": "building",
+   "area_m2": 97.9,
+   "dist_pcc_m": 251.6,
+   "centroide": [
+    -229.5,
+    -115.1
+   ]
+  },
+  "934474995": {
+   "tipo": "building",
+   "area_m2": 84.0,
+   "dist_pcc_m": 224.0,
+   "centroide": [
+    -206.0,
+    -98.3
+   ]
+  },
+  "934474996": {
+   "tipo": "building",
+   "area_m2": 55.6,
+   "dist_pcc_m": 278.6,
+   "centroide": [
+    -244.2,
+    -146.8
+   ]
+  },
+  "934474997": {
+   "tipo": "building",
+   "area_m2": 29.6,
+   "dist_pcc_m": 281.4,
+   "centroide": [
+    -242.1,
+    -151.7
+   ]
+  },
+  "934474998": {
+   "tipo": "building",
+   "area_m2": 29.9,
+   "dist_pcc_m": 280.6,
+   "centroide": [
+    -239.1,
+    -155.8
+   ]
+  },
+  "934474999": {
+   "tipo": "building",
+   "area_m2": 87.8,
+   "dist_pcc_m": 271.7,
+   "centroide": [
+    -232.8,
+    -157.9
+   ]
+  },
+  "934475000": {
+   "tipo": "building",
+   "area_m2": 136.4,
+   "dist_pcc_m": 271.9,
+   "centroide": [
+    -224.9,
+    -169.0
+   ]
+  },
+  "934475001": {
+   "tipo": "building",
+   "area_m2": 246.6,
+   "dist_pcc_m": 268.7,
+   "centroide": [
+    -216.0,
+    -177.6
+   ]
+  },
+  "934475002": {
+   "tipo": "building",
+   "area_m2": 67.8,
+   "dist_pcc_m": 312.2,
+   "centroide": [
+    -301.6,
+    -105.7
+   ]
+  },
+  "934475003": {
+   "tipo": "building",
+   "area_m2": 39.9,
+   "dist_pcc_m": 310.2,
+   "centroide": [
+    -296.3,
+    -109.9
+   ]
+  },
+  "934475004": {
+   "tipo": "building",
+   "area_m2": 108.1,
+   "dist_pcc_m": 308.6,
+   "centroide": [
+    -296.0,
+    -117.8
+   ]
+  },
+  "934475005": {
+   "tipo": "building",
+   "area_m2": 84.7,
+   "dist_pcc_m": 309.9,
+   "centroide": [
+    -290.7,
+    -124.4
+   ]
+  },
+  "934475006": {
+   "tipo": "building",
+   "area_m2": 89.0,
+   "dist_pcc_m": 332.5,
+   "centroide": [
+    -297.2,
+    -163.4
+   ]
+  },
+  "934475007": {
+   "tipo": "building",
+   "area_m2": 75.6,
+   "dist_pcc_m": 325.7,
+   "centroide": [
+    -290.3,
+    -155.0
+   ]
+  },
+  "934475008": {
+   "tipo": "building",
+   "area_m2": 140.3,
+   "dist_pcc_m": 303.3,
+   "centroide": [
+    -272.2,
+    -147.6
+   ]
+  },
+  "934475009": {
+   "tipo": "building",
+   "area_m2": 71.1,
+   "dist_pcc_m": 316.7,
+   "centroide": [
+    -282.4,
+    -151.0
+   ]
+  },
+  "934475010": {
+   "tipo": "building",
+   "area_m2": 224.9,
+   "dist_pcc_m": 305.3,
+   "centroide": [
+    -285.8,
+    -134.9
+   ]
+  },
+  "934475011": {
+   "tipo": "building",
+   "area_m2": 451.5,
+   "dist_pcc_m": 332.6,
+   "centroide": [
+    -314.4,
+    -141.0
+   ]
+  },
+  "934475012": {
+   "tipo": "building",
+   "area_m2": 291.9,
+   "dist_pcc_m": 332.6,
+   "centroide": [
+    -248.7,
+    -233.0
+   ]
+  },
+  "934475013": {
+   "tipo": "building",
+   "area_m2": 137.8,
+   "dist_pcc_m": 356.8,
+   "centroide": [
+    -285.8,
+    -225.9
+   ]
+  },
+  "934475014": {
+   "tipo": "building",
+   "area_m2": 336.5,
+   "dist_pcc_m": 241.3,
+   "centroide": [
+    -126.8,
+    -218.7
+   ]
+  },
+  "944857070": {
+   "tipo": "building",
+   "area_m2": 86.4,
+   "dist_pcc_m": 588.9,
+   "centroide": [
+    146.0,
+    577.0
+   ]
+  },
+  "1373373642": {
+   "tipo": "building",
+   "area_m2": 1107.2,
+   "dist_pcc_m": 843.3,
+   "centroide": [
+    -486.7,
+    700.7
+   ]
+  },
+  "1373373643": {
+   "tipo": "building",
+   "area_m2": 1267.3,
+   "dist_pcc_m": 843.7,
+   "centroide": [
+    -536.2,
+    666.2
+   ]
+  },
+  "1500313218": {
+   "tipo": "building",
+   "area_m2": 124.2,
+   "dist_pcc_m": 547.0,
+   "centroide": [
+    -543.6,
+    96.4
+   ]
+  }
+ },
+ "deposito": {
+  "vertices": [
+   [
+    -70.0,
+    138.0
+   ],
+   [
+    -27.0,
+    129.5
+   ],
+   [
+    -22.0,
+    91.5
+   ],
+   [
+    -30.6,
+    80.0
+   ],
+   [
+    -90.0,
+    81.6
+   ],
+   [
+    -86.7,
+    95.0
+   ]
+  ],
+  "area_m2": 3003.7,
+  "dist_pcc_m": 85.7,
+  "dist_troncal_m": 19.4
+ },
+ "cabecera_a_pcc_m": 73.5,
+ "t325": [
+  2.3879999999771826,
+  76.94599999999627
+ ]
+}

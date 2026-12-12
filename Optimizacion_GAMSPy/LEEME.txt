@@ -1,0 +1,84 @@
+Optimización del BESS del circuito TIM208 con GAMSPy (monográfico, versión 18)
+==============================================================================
+
+Contenido
+- optimizar_bess_tim208.py : modelo de mínimo costo total anualizado (CTA).
+- datos\horario.csv        : 9,672 horas: CMg con tope, retiros de Edeeste, curva medida de TIM208 (S y P del medidor
+                             TIM II-MS08) y potencia de carga admisible de cada hora (pc_adm_mw), calculada con las
+                             corrientes y tensiones de fase medidas y la ampacidad de 590 A. Sin cambios desde la v14.
+- datos\eventos.csv        : los seis eventos de déficit en hora oficial (v16).
+- datos\parametros.json    : parámetros económicos y técnicos del libro Calculos_respaldo_Monografico_v16.xlsx.
+- ejecutar.bat             : ejecuta el modelo y deja una ventana abierta con el resumen.
+- Archivos *_v10, *_v13, *_v15, *_v16 y *_v17 : versiones anteriores, solo como respaldo. Los resultados de las corridas del
+  24-nov-2026 a las 17:46 (versión 15) y a las 19:17 (versión 16) y del 25-nov-2026 a las 08:30 (versión 17) quedaron como
+  Resultados_GAMSPy_BESS_TIM208_v15.*, _v16.* y _v17.*.
+
+Requisitos (una sola vez)
+1. Python 3.10 o posterior.
+2. python -m pip install gamspy pandas openpyxl
+3. Licencia académica de GAMSPy instalada en el equipo: gamspy install license <código de acceso>
+   (el código lo instala el usuario; no se comparte). Para comprobarla: gamspy show license
+
+Ejecución
+- Doble clic en ejecutar.bat, o en una terminal:  python optimizar_bess_tim208.py
+- Solver por defecto: HiGHS (gamspy install solver highs). Alternativa: --solver CPLEX
+- Prueba corta sin licencia completa: python optimizar_bess_tim208.py --dias 15
+- Tiempo aproximado: 2 a 3 minutos para los 30 casos y el cálculo del umbral de costo.
+
+Salidas
+- Resultados_GAMSPy_BESS_TIM208.xlsx (hojas Casos, Despacho horario, Referencia Tabla 3.13, Ejecución)
+- Resultados_GAMSPy_BESS_TIM208.csv
+- Resultados_GAMSPy_BESS_TIM208_registro.txt (registro del solver)
+
+Casos
+V1, V2  Validación: escenarios C y D con la regla de despacho de la sección 3.3.3 (deben dar los valores de la Tabla 3.13).
+I1      Isla completa con la demanda medida antes de los cortes: 7.10 MW, inversor de 9.28 MVA y 37.07 MWh, con la regla
+        de despacho (variante de la Tabla 3.14).
+D1      Escenario C con despacho óptimo (hasta un ciclo equivalente por día).
+D2      Como D1, con 6 MW firmes en la hora de mayor retiro diario de Edeeste.
+O1-O3   Tamaño óptimo (P, E) con R1, R3 y una energía utilizable mínima para el respaldo:
+        21.87 MWh (C), 17.37 MWh (evento mayor dentro de la ventana) y 23.10 MWh (evento mayor completo).
+O4      Tamaño óptimo sin requisito de respaldo.
+O5      Rango de la hipótesis H1 (3 a 6 MW y 4 a 5 horas de autonomía), tamaños continuos, sin requisito de respaldo.
+M1-M4   Como O1 a O4, con contenedores enteros de 5.64 MWh: modelo entero mixto (MILP) que elige el número de
+        contenedores n, con E = 5.64 · n.
+M5      Rango de H1 con contenedores enteros y la potencia del respaldo (R1 y R3).
+M6      Rango de H1 con contenedores enteros, sin requisito de respaldo.
+N1-N8   Comprobación de los casos M: un LP por cada número fijo de contenedores, de 1 a 8, con R1 y R3.
+F2-F4   Como O1, con potencia firme durante 2, 3 y 4 horas diarias.
+G2-G4   Como O4, con potencia firme durante 2, 3 y 4 horas diarias.
+U1      Costo instalado con el que el tamaño óptimo de O1 iguala el CTA de la alternativa sin BESS.
+
+Cambio de la versión 16 (eventos de déficit en hora oficial)
+- El registro de interrupciones de Edeeste anota los cortes con una hora de más desde junio de 2026 (Anexo E del
+  monográfico). Por eso los seis eventos de déficit pasan a la hora oficial: inicio y fin del medidor de la cabecera
+  más 23 minutos, y energía no servida igual a la potencia media del registro por la duración oficial.
+- eventos.csv: inicio, período y fracción de hora en hora oficial; energía total de 78.72 MWh (antes 87.63). El evento
+  mayor, del 26 de agosto de 2026, deja de servir 23.10 MWh (antes 29.09) y 17.37 MWh dentro de la ventana (antes 16.51).
+- parametros.json: valor de la ENS al CMg de 835,310 RD$ en 13 meses (antes 928,866), que solo cambia el nivel
+  del CTA de todas las alternativas; el ΔCTA no cambia por este dato.
+- La curva horaria y los demás parámetros no cambian.
+- Resultados esperados (comprobación independiente con HiGHS): V1 con CTA de 419.79 millones de RD$/año y ΔCTA de 26.44;
+  cobertura de V1 del 45.4 %; O1 igual que antes (6.93 MW y 30 MWh, ΔCTA de 17.20); cambian O2 y O3.
+- Hay que volver a ejecutar ejecutar.bat para actualizar Resultados_GAMSPy_BESS_TIM208.xlsx.
+
+Cambio de la versión 17 (isla completa con la demanda medida)
+- Caso nuevo I1: el BESS que sostendría en isla los seis eventos con la demanda que midió el medidor en la hora previa
+  a cada corte (hasta 7.10 MW el 27-ago-2026), con el inversor que exige la fase más cargada (9.28 MVA) y la energía del
+  evento del 26-ago-2026 con esa demanda (27.01 MWh utilizables, 37.07 MWh nominales). Parámetros nuevos en
+  parametros.json: p_isla_medida_mw, s_isla_medida_mva y e_isla_medida_mwh.
+- En los casos con la regla de despacho, la potencia firme acreditada se limita a la demanda coincidente del circuito
+  (6.93 MW). No cambia V1 ni V2, que tienen 6 MW.
+- Resultados esperados (comprobación independiente con HiGHS): I1 con ΔCTA de 34.58 millones de RD$/año y VPN de
+  −262.98 millones; los demás casos, iguales a la corrida de la versión 16.
+- Hay que volver a ejecutar ejecutar.bat para actualizar Resultados_GAMSPy_BESS_TIM208.xlsx.
+
+Cambio de la versión 18 (modelo entero mixto con contenedores enteros)
+- Casos nuevos M2 a M6, O5 y N1 a N8. En M1 a M6 el número de contenedores n es una variable entera (0 a 20) y
+  E = 5.64 · n: el problema es entero mixto (MILP) y HiGHS elige n por ramificación y acotamiento. En M5, M6 y O5,
+  la potencia queda entre 3 y 6 MW y la energía entre 4 y 5 horas de esa potencia (rango de la hipótesis H1).
+- Los casos de la versión 17 no cambian.
+- Resultados esperados (comprobación independiente con HiGHS), ΔCTA en millones de RD$/año:
+  M1 6 contenedores, 23.98;  M2 5, 14.07;  M3 6, 23.98;  M4 2, −18.57;  M5 5 con 6 MW, 22.73;
+  M6 3 con 4.23 MW, 4.58;  O5 3 MW y 12 MWh, 3.25;  N1 a N8: 3.76, −13.21, −4.43, 4.66, 14.07, 23.98, 34.42 y 45.54.
+- Hay que volver a ejecutar ejecutar.bat para actualizar Resultados_GAMSPy_BESS_TIM208.xlsx.

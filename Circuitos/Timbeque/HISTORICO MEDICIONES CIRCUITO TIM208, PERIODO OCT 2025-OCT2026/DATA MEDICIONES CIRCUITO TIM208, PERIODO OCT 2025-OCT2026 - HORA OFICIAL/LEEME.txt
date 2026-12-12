@@ -1,0 +1,91 @@
+﻿MEDICIONES DE LA CABECERA DE TIM208 CON LA HORA CORREGIDA
+Copia de la carpeta «DATA MEDICIONES CIRCUITO TIM208, PERIODO OCT 2025-OCT2026»
+====================================================================================
+
+1. QUÉ CONTIENE ESTA CARPETA
+
+- Los 13 archivos mensuales del medidor TIM II-MS08 (cabecera del circuito TIM208), del 1 de octubre de 2025 al
+  31 de octubre de 2026: 9,504 registros horarios. Tienen el mismo nombre, el mismo formato (.xls) y las mismas
+  columnas que los originales, con la hora corregida y tres columnas añadidas al final.
+- Serie_horaria_TIM208_9672h.xlsx: la serie de 9,672 horas con que el monográfico valoriza el BESS, lista para usar.
+- corregir_hora_medidor.py: el programa que generó esta copia a partir de la carpeta original.
+
+Los valores medidos (energías, tensiones y corrientes) son idénticos a los originales. La carpeta original no se
+modificó.
+
+
+2. CORRECCIÓN APLICADA
+
+FECHA (columna A) = hora del medidor + 23 minutos = hora oficial.
+
+El reloj del medidor va atrasado. En los dos apagones generales del período, el medidor registra la pérdida de
+tensión entre 20 y 25 minutos antes de la hora oficial:
+
+  Apagón                 Hora oficial             Medidor
+  11 de noviembre 2025   13:23:19 a 13:25:09      13:00
+  23 de febrero 2026     10:50:00 a 10:53:28      10:30
+
+Fuentes de la hora oficial: OC (2025), informe OC-GO-07-IDE-20251126-V0, e IEUASD (2026), informe suplementario del
+apagón del 23 de febrero de 2026. Se suma el punto medio, 23 minutos, como en el Anexo E del monográfico.
+
+FECHA sigue marcando el FIN del intervalo de una hora. Ejemplo: el registro con FECHA 01/08/2026 01:23 cubre de
+00:23 a 01:23 en hora oficial (de 00:00 a 01:00 en el reloj del medidor).
+
+
+3. COLUMNAS AÑADIDAS (M, N y O)
+
+  FECHA MEDIDOR       La FECHA original, en la hora del reloj del medidor.
+  FECHA DEL PERÍODO   Fecha del período horario al que el monográfico asigna el registro.
+  PERÍODO             Período horario de esa fecha: 1 = 00:00–01:00, ..., 24 = 23:00–24:00.
+
+
+4. CÓMO USAR LOS DATOS PARA OBTENER LOS MISMOS RESULTADOS DEL MONOGRÁFICO
+
+a) Valorización y optimización (curva horaria, desplazamiento de carga, Tablas 3.12 a 3.14, Anexo D):
+   asigne cada registro a la FECHA DEL PERÍODO y al PERÍODO de las columnas N y O. Es el período de la hora oficial
+   que contiene 37 de los 60 minutos del registro, el mismo que indica el reloj del medidor.
+   No interpole la curva a la hora oficial: el monográfico conserva la curva con la hora del medidor, porque
+   alinearla con la hora oficial solo aumenta el ΔCTA del escenario C en 0.12 millones de RD$ por año, el 0.5 %
+   (Anexo E). Si se interpola, el resultado cambia en esa cantidad.
+
+b) Serie de 9,672 horas: la valorización usa los 403 días del costo marginal del OC, del 1 de octubre de 2025
+   (período 1) al 7 de noviembre de 2026 (período 24). Del 1 al 7 de noviembre de 2026 no hay mediciones; se usan
+   las del mismo día de la semana de noviembre de 2025 (364 días antes). Esas 168 horas tienen Relleno = 1 en el
+   archivo Serie_horaria_TIM208_9672h.xlsx.
+   La serie redondea como la hoja «Curva medida» del libro de cálculo: energías a 4 decimales y tensiones y
+   corrientes a 2. Se comparó hora por hora con Calculos_respaldo_Monografico_v19.xlsx: 0 diferencias en 9,672 horas.
+
+c) Eventos de déficit: el monográfico los fecha en hora oficial. El inicio y el fin se obtienen ajustando la energía
+   horaria medida y se les suman 23 minutos (hoja «Eventos de déficit» de la serie):
+
+  Evento   Inicio (medidor)    Fin (medidor)       Inicio (oficial)    Fin (oficial)       Duración (h)
+  1        11/10/2025 20:40    12/10/2025 00:23    11/10/2025 21:03    12/10/2025 00:46    3.72
+  2        31/01/2026 20:28    31/01/2026 21:15    31/01/2026 20:51    31/01/2026 21:38    0.78
+  3        04/05/2026 19:46    04/05/2026 20:44    04/05/2026 20:09    04/05/2026 21:07    0.97
+  4        26/08/2026 20:35    27/08/2026 00:37    26/08/2026 20:58    27/08/2026 01:00    4.03
+  5        27/08/2026 22:02    28/08/2026 01:04    27/08/2026 22:25    28/08/2026 01:27    3.03
+  6        20/09/2026 21:05    20/09/2026 23:21    20/09/2026 21:28    20/09/2026 23:44    2.27
+
+d) El registro de interrupciones de Edeeste (Datos Timbeque.xlsx) no está en esta carpeta y tiene su propia
+   corrección: anota los cortes entre 9 y 14 minutos después de la hora oficial y, desde junio de 2026, con una
+   hora de más, según confirmó Edeeste. El medidor no tiene ese salto de una hora, por eso esta copia solo suma los
+   23 minutos.
+
+
+5. COMPROBACIONES
+
+- 13 archivos y 9,504 registros, sin huecos ni duplicados, igual que la carpeta original.
+- En todos los registros, FECHA − FECHA MEDIDOR = 23 minutos, y los valores medidos son idénticos.
+- Primer registro: 01/10/2025 01:23 en hora oficial (01:00 en el medidor). Último: 01/11/2026 00:23 (00:00).
+- Energía activa medida en los 9,504 registros: 44.32 GWh.
+- Mayor demanda horaria: 7.23 MW, el 1 de agosto de 2026, período 24.
+- Demanda coincidente de punta de 6.93 MW: 28 de julio de 2026, período 22 (21:00–22:00), la hora de mayor retiro
+  de Edeeste del año.
+
+
+6. CÓMO REGENERAR ESTA COPIA
+
+Desde esta carpeta:   python corregir_hora_medidor.py
+Requiere Python 3 con xlrd, xlwt y openpyxl. Lee la carpeta original, que debe estar junto a esta, vuelve a escribir
+los 13 archivos y la serie, y compara la serie con el libro de cálculo del monográfico si lo encuentra en la carpeta
+Monografico_v2.
